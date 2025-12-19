@@ -1,0 +1,8 @@
+{
+  "name": "FalconTron - Secure Search",
+  "description": "A high-security movie localization initiative powered by Gemini technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
